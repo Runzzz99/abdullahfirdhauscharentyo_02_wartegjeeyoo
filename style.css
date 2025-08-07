@@ -1,0 +1,14 @@
+/* Navbar */
+.container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1.4rem 7%;
+  background-color: aquamarine;
+  border-bottom: 1px salmon;
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 9999;
+}
